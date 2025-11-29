@@ -1,0 +1,8 @@
+{
+  "name": "Audio Visualisierer",
+  "description": "High-performance audio-reactive laser visualization system for projection mapping.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture"
+  ]
+}
